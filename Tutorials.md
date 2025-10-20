@@ -16,8 +16,7 @@ from poke.writing import jones_to_fits
 import numpy as np
 import ipdb
 
-N_LAMS = 5
-N_RAYS = 32
+N_RAYS = 32 # Across the edge of the pupil, actual number of rays is N_RAYS x N_RAYS 
 
 WAVELENGTH = 550
 BANDWIDTH = 0.1
